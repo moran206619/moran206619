@@ -16,5 +16,3 @@ host, meta.hpke-keys.privacy-gateway.cloudflare.com, Muse
 host, meta-ohttp-relay-prod.fastly-edge.com, Muse
 host, meta-ohttp-config-prod.fastly-edge.com, Muse
 host-suffix, multimango.com, Muse
- 
-;host, www.example.com, direct
