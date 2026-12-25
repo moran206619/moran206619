@@ -1,0 +1,26 @@
+# NAME: 红果去广告
+# AUTHOR: kiki0-zz（整理自 Thelongdarkorg 与 HongGuo Lite），Quantumult X 转换版
+# SOURCE: https://github.com/kiki0-zz/QX_rules/blob/main/loon/master/hongguo_ad_block.plugin
+# UPDATED: 2026-12-26
+# 说明: 只拦穿山甲/Pangle 广告域与字节广告素材域，不封 zijieapi/snssdk 主域，签到领金币接口不受影响；激励广告可能播不了。
+
+host-keyword, pangolin, reject
+host-suffix, pglstatp-toutiao.com, reject
+host-suffix, pglstatp-toutiao-b.com, reject
+host-suffix, pglstatp-toutiao1.com, reject
+host-suffix, pangle.io, reject
+host-keyword, -ad-sign.byteimg.com, reject
+host, ad.toutiao.com, reject
+host, zlink.ugsdk.cn, reject
+host-keyword, reading-ad, reject
+host-keyword, qznovelvod-ad, reject
+host-keyword, ads0-normal, reject
+host-keyword, ads1-normal, reject
+host-keyword, ads2-normal, reject
+host-keyword, ads3-normal, reject
+host-keyword, ads4-normal, reject
+host-keyword, ads5-normal, reject
+host-keyword, ads6-normal, reject
+host-keyword, ads7-normal, reject
+host-keyword, ads8-normal, reject
+host-keyword, ads9-normal, reject
