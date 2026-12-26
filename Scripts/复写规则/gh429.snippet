@@ -1,17 +1,11 @@
+#!name=GitHub 429
+#!desc=解除 GitHub 429 限制
+#!date=2025-04-29
+#!author=PoetryU
+#!repo=https://github.com/PoetryU/Scientist
+#!category=PoetryU
+#!url=https://raw.githubusercontent.com/PoetryU/Scientist/master/QuantumultX/rewrite/gh429.snippet
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200046-BUR 1798275677 3475074432</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+^https://.*\.githubusercontent\.com\/ url request-header (\r\n)Accept-Language:.+(\r\n) request-header $1Accept-Language: en-us$2
+
+hostname = *.githubusercontent.com
