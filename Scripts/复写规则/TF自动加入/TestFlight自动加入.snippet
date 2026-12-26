@@ -1,0 +1,8 @@
+# TestFlight 自动加入 - 抓登录态重写（配合定时任务 AutoJoinTF-QX.js）
+# 打开 TestFlight App 时自动保存 session，供定时任务发加入请求。
+# 加入成功后可关掉本重写和定时任务。
+
+^https:\/\/testflight\.apple\.com\/v3\/accounts\/.*\/apps$ url script-request-header https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/%E5%A4%8D%E5%86%99%E8%A7%84%E5%88%99/TF%E8%87%AA%E5%8A%A8%E5%8A%A0%E5%85%A5/AutoJoinTF-QX.js
+
+[mitm]
+hostname = testflight.apple.com
