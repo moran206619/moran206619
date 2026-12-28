@@ -2,7 +2,7 @@
 # AUTHOR: kiki0-zz（整理自 Thelongdarkorg 与 HongGuo Lite），Quantumult X 重写转换版
 # SOURCE: https://github.com/kiki0-zz/QX_rules/blob/main/loon/master/hongguo_ad_block.plugin
 # UPDATED: 2026-12-29
-# 说明: 只拦穿山甲/Pangle 广告域与字节广告素材域，不封 zijieapi/snssdk 主域，签到领金币接口不受影响；激励广告可能播不了。需 MITM 解密对应域名。2026-12-29 实验: ads3/ads5-normal-lf 广告决策接口改 reject-dict 返回空 JSON，试图去掉插播黑屏广告位，效果待真机验证。
+# 说明: 只拦穿山甲/Pangle 广告域与字节广告素材域，不封 zijieapi/snssdk 主域，签到领金币接口不受影响；激励广告可能播不了。需 MITM 解密对应域名。2026-12-29 实验记录: ads3/ads5-normal-lf 改 reject-dict 返回空 JSON 未能去掉插播黑屏广告位，已回滚；api5 主接口 MITM 有证书校验、抓包改接口走不通。
 
 [rewrite_local]
 ^https?:\/\/[^\/]*pangolin[^\/]*\/ url reject
@@ -15,7 +15,6 @@
 ^https?:\/\/zlink\.ugsdk\.cn\/ url reject
 ^https?:\/\/[^\/]*reading-ad[^\/]*\/ url reject
 ^https?:\/\/[^\/]*qznovelvod-ad[^\/]*\/ url reject
-^https?:\/\/ads[35]-normal-lf\.zijieapi\.com\/ url reject-dict
 ^https?:\/\/[^\/]*ads[0-9]-normal[^\/]*\/ url reject
 
 [mitm]
