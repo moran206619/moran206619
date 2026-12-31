@@ -1,8 +1,15 @@
-[MITM]
-hostname = api.wfdata.club
+#!name=威锋签到
+#!desc=抓取威锋 Cookie 并每天 0:01 自动签到。需开启资源解析器；Cookie 抓到后可在面板关掉抓取开关，签到任务不受影响。
+#!date=2026-12-31
+#!homepage=https://github.com/moran206619/moran206619
+#!requirement=Quantumult X 991+，开启资源解析器
+#!arg switch 抓取Cookie = true
 
 [rewrite_local]
-^https?:\/\/api.wfdata.club\/v1\/auth\/signin url script-request-body https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/复写规则/weifeng/cookie.js
+{{{抓取Cookie}}}^https?:\/\/api.wfdata.club\/v1\/auth\/signin url script-request-body https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/复写规则/weifeng/cookie.js
 
 [task_local]
-1 0 * * * https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/复写规则/weifeng/weifeng-tasks.js
+1 0 * * * https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/复写规则/weifeng/weifeng-tasks.js, tag=威锋签到, img-url=https://raw.githubusercontent.com/moran206619/moran206619/main/icon/%E5%A8%81%E9%94%8B.png, enabled=true
+
+[mitm]
+hostname = api.wfdata.club
