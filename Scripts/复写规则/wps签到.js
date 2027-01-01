@@ -1,9 +1,9 @@
 #!name=WPS签到
 #!desc=抓取 WPS Cookie 并每天 10:00 自动签到。需开启资源解析器；Cookie 抓到后可在面板关掉抓取开关，签到任务不受影响。
-#!author=莫然
+#!author=MaYIHEI
 #!version=1.0
 #!updated=2027-01-01
-#!homepage=https://github.com/moran206619/moran206619
+#!homepage=https://github.com/MaYIHEI/paperclip
 #!arg switch cookie = true
 #!arg title cookie = 抓取Cookie
 #!arg info cookie = Cookie 抓到后可关闭，签到任务不受影响
