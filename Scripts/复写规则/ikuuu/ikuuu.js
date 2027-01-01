@@ -5,7 +5,7 @@ if (typeof $request !== "undefined") {
   if (cookie && (cookie.includes("uid=") || cookie.includes("key=") || cookie.includes("email="))) {
     const old = $prefs.valueForKey(KEY);
     $prefs.setValueForKey(cookie, KEY);
-    if (old !== cookie) $notify("ikuuu 签到", "Cookie 获取成功", "可以关掉抓取开关，签到任务不受影响");
+    $notify("ikuuu 签到", "Cookie 获取成功", "可以关掉抓取开关，签到任务不受影响");
   } else {
     const names = cookie ? cookie.split(";").map(x => x.split("=")[0].trim()).join(",") : "无Cookie头";
     $notify("ikuuu 签到", "没抓到登录Cookie", "字段: " + names);
