@@ -2,9 +2,7 @@
 #!desc=修正广告屏蔽误伤的域名，全部直连；含QQ安全中心放行规则
 #!author=莫然
 #!version=1.0
-#!date=2027-01-01
 #!updated=2027-01-01
-#!category=分流规则
 #!homepage=https://github.com/moran206619/moran206619
 
 # > dedao

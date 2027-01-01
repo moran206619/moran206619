@@ -1,18 +1,15 @@
 #!name=GitHub 429
 #!desc=解除 GitHub 429 限制。需开启资源解析器，面板可开关本条重写。
-#!updated=2027-01-01
-#!date=2026-12-31
 #!author=莫然
 #!version=1.0
-#!category=复写规则
+#!updated=2027-01-01
 #!homepage=https://github.com/moran206619/moran206619
-#!requirement=Quantumult X 991+，开启资源解析器
-#!arg switch 脚本开关 = true
-#!arg title 脚本开关 = 脚本开关
-#!arg info 脚本开关 = 关闭后整条重写不生效
+#!arg switch script = true
+#!arg title script = 脚本开关
+#!arg info script = 关闭后整条重写不生效
 
 [rewrite_local]
-{{{脚本开关}}}^https://.*\.githubusercontent\.com\/ url request-header (\r\n)Accept-Language:.+(\r\n) request-header $1Accept-Language: en-us$2
+{{{script}}}^https://.*\.githubusercontent\.com\/ url request-header (\r\n)Accept-Language:.+(\r\n) request-header $1Accept-Language: en-us$2
 
 [mitm]
 hostname = *.githubusercontent.com

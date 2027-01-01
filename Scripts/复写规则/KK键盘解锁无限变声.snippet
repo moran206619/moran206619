@@ -3,19 +3,17 @@
 #!author=莫然
 #!version=1.0
 #!updated=2027-01-01
-#!date=2026-12-31
 #!homepage=https://github.com/moran206619/moran206619
-#!requirement=Quantumult X 991+，开启资源解析器
-#!arg switch 脚本开关 = true
-#!arg title 脚本开关 = 脚本开关
-#!arg info 脚本开关 = 关闭后整条重写不生效
-#!arg number 变声次数 = 999
-#!arg title 变声次数 = 变声次数
-#!arg info 变声次数 = 面板里填的数字会写进变声次数
+#!arg switch script = true
+#!arg title script = 脚本开关
+#!arg info script = 关闭后整条重写不生效
+#!arg text count = 999
+#!arg title count = 变声次数
+#!arg info count = 面板里填的数字会写进变声次数
 
 [rewrite_local]
-{{{脚本开关}}}^https?:\/\/kk\.weshine\.im\/v1\.0\/text2voice\/(checkCount|consumeCount) url jsonjq-response-body .data.totalCount = {{{变声次数}}} | .data.currCount = {{{变声次数}}}
-{{{脚本开关}}}^https?:\/\/kk\.weshine\.im\/v1\.0\/text2voice\/createTtsAudio url jsonjq-response-body .data.freeCount = {{{变声次数}}}
+{{{script}}}^https?:\/\/kk\.weshine\.im\/v1\.0\/text2voice\/(checkCount|consumeCount) url jsonjq-response-body .data.totalCount = {{{count}}} | .data.currCount = {{{count}}}
+{{{script}}}^https?:\/\/kk\.weshine\.im\/v1\.0\/text2voice\/createTtsAudio url jsonjq-response-body .data.freeCount = {{{count}}}
 
 [mitm]
 hostname = kk.weshine.im

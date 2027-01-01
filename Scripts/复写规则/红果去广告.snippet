@@ -1,37 +1,36 @@
 #!name=红果去广告（重写版）
 #!desc=只拦穿山甲/Pangle 广告域与字节广告素材域，不封主域。需开启资源解析器，面板可分三组开关。实测插播为黑屏读秒、不能提前上滑，已从手机删除，仅留仓库备用。
-#!updated=2027-01-01
 #!author=莫然
 #!version=1.0
-#!date=2026-12-31
+#!updated=2027-01-01
 #!homepage=https://github.com/moran206619/moran206619
-#!requirement=Quantumult X 991+，开启资源解析器
-#!arg switch 穿山甲广告 = true
-#!arg title 穿山甲广告 = 穿山甲广告
-#!arg info 穿山甲广告 = 关闭后穿山甲/Pangle 广告域不拦
-#!arg switch 字节广告素材 = true
-#!arg title 字节广告素材 = 字节广告素材
-#!arg info 字节广告素材 = 关闭后字节广告素材域不拦
-#!arg switch 广告接口 = true
-#!arg title 广告接口 = 广告接口
-#!arg info 广告接口 = 关闭后广告接口域不拦
+#!arg switch pangle = true
+#!arg title pangle = 穿山甲广告
+#!arg info pangle = 关闭后穿山甲/Pangle 广告域不拦
+#!arg switch material = true
+#!arg title material = 字节广告素材
+#!arg info material = 关闭后字节广告素材域不拦
+#!arg switch api = true
+#!arg title api = 广告接口
+#!arg info api = 关闭后广告接口域不拦
+
 # 整理自 Thelongdarkorg 与 HongGuo Lite，Quantumult X 重写转换版。
 # 说明：签到领金币接口不受影响；激励广告可能播不了。需 MITM 解密对应域名。
 # 2026-12-29 实验记录：ads3/ads5-normal-lf 改 reject-dict 返回空 JSON 未能去掉插播黑屏广告位，已回滚；api5 主接口 MITM 有证书校验、抓包改接口走不通。
 # 2026-12-30 实测：插播黑屏读秒与广告本身秒数相同、不能提前上滑，随后已从手机删除本重写。
 
 [rewrite_local]
-{{{穿山甲广告}}}^https?:\/\/[^\/]*pangolin[^\/]*\/ url reject
-{{{穿山甲广告}}}^https?:\/\/([^\/]+\.)?pglstatp-toutiao\.com\/ url reject
-{{{穿山甲广告}}}^https?:\/\/([^\/]+\.)?pglstatp-toutiao-b\.com\/ url reject
-{{{穿山甲广告}}}^https?:\/\/([^\/]+\.)?pglstatp-toutiao1\.com\/ url reject
-{{{穿山甲广告}}}^https?:\/\/([^\/]+\.)?pangle\.io\/ url reject
-{{{字节广告素材}}}^https?:\/\/[^\/]*-ad-sign\.byteimg\.com\/ url reject
-{{{字节广告素材}}}^https?:\/\/ad\.toutiao\.com\/ url reject
-{{{字节广告素材}}}^https?:\/\/zlink\.ugsdk\.cn\/ url reject
-{{{字节广告素材}}}^https?:\/\/[^\/]*reading-ad[^\/]*\/ url reject
-{{{字节广告素材}}}^https?:\/\/[^\/]*qznovelvod-ad[^\/]*\/ url reject
-{{{广告接口}}}^https?:\/\/[^\/]*ads[0-9]-normal[^\/]*\/ url reject
+{{{pangle}}}^https?:\/\/[^\/]*pangolin[^\/]*\/ url reject
+{{{pangle}}}^https?:\/\/([^\/]+\.)?pglstatp-toutiao\.com\/ url reject
+{{{pangle}}}^https?:\/\/([^\/]+\.)?pglstatp-toutiao-b\.com\/ url reject
+{{{pangle}}}^https?:\/\/([^\/]+\.)?pglstatp-toutiao1\.com\/ url reject
+{{{pangle}}}^https?:\/\/([^\/]+\.)?pangle\.io\/ url reject
+{{{material}}}^https?:\/\/[^\/]*-ad-sign\.byteimg\.com\/ url reject
+{{{material}}}^https?:\/\/ad\.toutiao\.com\/ url reject
+{{{material}}}^https?:\/\/zlink\.ugsdk\.cn\/ url reject
+{{{material}}}^https?:\/\/[^\/]*reading-ad[^\/]*\/ url reject
+{{{material}}}^https?:\/\/[^\/]*qznovelvod-ad[^\/]*\/ url reject
+{{{api}}}^https?:\/\/[^\/]*ads[0-9]-normal[^\/]*\/ url reject
 
 [mitm]
 hostname = *pangolin*, *.pglstatp-toutiao.com, *.pglstatp-toutiao-b.com, *.pglstatp-toutiao1.com, *.pangle.io, *-ad-sign.byteimg.com, ad.toutiao.com, zlink.ugsdk.cn, *reading-ad*, *qznovelvod-ad*, *ads*-normal*
