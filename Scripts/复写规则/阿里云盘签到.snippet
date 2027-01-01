@@ -4,12 +4,9 @@
 #!version=1.0
 #!updated=2027-01-01
 #!homepage=https://github.com/lowking/Scripts
-#!arg switch cookie = true
-#!arg title cookie = 抓取Cookie
-#!arg info cookie = Cookie 抓到后可关闭，签到任务不受影响
 
 [rewrite_local]
-{{{cookie}}}^https:\/\/auth\.(aliyundrive|alipan)\.com\/v2\/account\/token url script-response-body https://raw.githubusercontent.com/lowking/Scripts/master/ali/aliYunPanCheckIn.js
+^https:\/\/auth\.(aliyundrive|alipan)\.com\/v2\/account\/token url script-response-body https://raw.githubusercontent.com/lowking/Scripts/master/ali/aliYunPanCheckIn.js
 
 [task_local]
 30 0 * * * https://raw.githubusercontent.com/lowking/Scripts/master/ali/aliYunPanCheckIn.js, tag=阿里云签到, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/alicloud.png, enabled=true

@@ -1,15 +1,12 @@
 #!name=ikuuu签到
-#!desc=抓取 ikuuu Cookie 并每天 8:20 自动签到。需开启资源解析器；Cookie 抓到后可在面板关掉抓取开关，签到任务不受影响。Cookie 约 7 天过期，过期后打开 ikuuu.top/user 重新抓一次。
+#!desc=抓取 ikuuu Cookie 并每天 8:20 自动签到。需开启资源解析器。Cookie 约 7 天过期，过期后打开 ikuuu.top/user 重新抓一次。
 #!author=莫然
 #!version=1.0
 #!updated=2027-01-01
 #!homepage=https://github.com/moran206619/moran206619
-#!arg switch cookie = true
-#!arg title cookie = 抓取Cookie
-#!arg info cookie = Cookie 抓到后可关闭，签到任务不受影响
 
 [rewrite_local]
-{{{cookie}}}^https:\/\/ikuuu\.(top|pw)\/user url script-request-header https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/%E5%A4%8D%E5%86%99%E8%A7%84%E5%88%99/ikuuu/ikuuu.js?v=4
+^https:\/\/ikuuu\.(top|pw)\/user url script-request-header https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/%E5%A4%8D%E5%86%99%E8%A7%84%E5%88%99/ikuuu/ikuuu.js?v=4
 
 [task_local]
 20 8 * * * https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/%E5%A4%8D%E5%86%99%E8%A7%84%E5%88%99/ikuuu/ikuuu.js?v=4, tag=ikuuu签到, enabled=true
