@@ -1,6 +1,11 @@
-# 分流规则配置片段包含若干条分流规则；可通过资源引用的方式使用。
-# 片段文件将保存在 Quantumult X 目录下的 Profiles 子目录中。
-# 样例可参见 https://raw.githubusercontent.com/crossutility/Quantumult-X/master/filter.snippet
+#!name=Muse
+#!desc=Muse 分流规则，16 条，强制走 Ai 合集策略组
+#!author=莫然
+#!date=2027-01-01
+#!updated=2027-01-01
+#!category=分流规则
+#!homepage=https://github.com/moran206619/moran206619
+
 host-suffix, muse.ai, proxy
 host-suffix, museai.com, proxy
 host-suffix, meta.ai, proxy

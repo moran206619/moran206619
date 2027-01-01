@@ -1,8 +1,9 @@
 #!name=小米商城签到
 #!desc=抓取小米商城 Cookie 并每天 8:15 自动签到。Cookie 抓到后可关掉获取 Cookie 的重写，签到任务不受影响。
-#!author=MaYIHEI
+#!updated=2027-01-01
+#!author=莫然
 #!date=2026-12-31
-#!homepage=https://github.com/MaYIHEI/paperclip
+#!homepage=https://github.com/moran206619/moran206619
 
 [rewrite_local]
 ^https:\/\/shop-api\.retail\.mi\.com\/mtop\/mf\/act\/infinite\/(do|done) url script-request-header https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/mishop/mishop.cookie.js
