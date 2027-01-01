@@ -49,3 +49,11 @@ DOMAIN,msg.umeng.com
 DOMAIN,msg.umengcloud.com
 # > zhiboba
 DOMAIN-SUFFIX,stats.qiumibao.com
+
+# > qq安全中心（本地补充，2026-12-25 实测放行后令牌可刷新）
+DOMAIN-SUFFIX,rmonitor.qq.com
+DOMAIN-SUFFIX,rqd.qq.com
+DOMAIN-SUFFIX,mazu.m.qq.com
+DOMAIN-SUFFIX,apd-pcdnwxstat.teg.tencent-cloud.net
+DOMAIN-SUFFIX,apd-nat.teg.tencent-cloud.net
+DOMAIN-SUFFIX,apd-login.teg.tencent-cloud.net
