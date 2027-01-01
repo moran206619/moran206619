@@ -4,20 +4,23 @@
 #!version=1.0
 #!updated=2027-01-01
 #!homepage=https://github.com/moran206619/moran206619
+#!arg switch enabled = true
+#!arg title enabled = 启用规则
+#!arg info enabled = 关闭后整表规则不生效
 
-host-suffix, muse.ai, proxy
-host-suffix, museai.com, proxy
-host-suffix, meta.ai, proxy
-host-suffix, meta.com, proxy
-host-suffix, vibes.ai, proxy
-host-suffix, atmeta.com, proxy
-host-suffix, metaaivm.com, proxy
-host-suffix, metaaiusercontent.com, proxy
-host-suffix, ecto1usercontent.com, proxy
-host, hatch.ecto1.ai, proxy
-host, node.hatch.one, proxy
-host, meta.privacy-gateway.cloudflare.com, proxy
-host, meta.hpke-keys.privacy-gateway.cloudflare.com, proxy
-host, meta-ohttp-relay-prod.fastly-edge.com, proxy
-host, meta-ohttp-config-prod.fastly-edge.com, proxy
-host-suffix, multimango.com, proxy
+{{{enabled}}}host-suffix, muse.ai, proxy
+{{{enabled}}}host-suffix, museai.com, proxy
+{{{enabled}}}host-suffix, meta.ai, proxy
+{{{enabled}}}host-suffix, meta.com, proxy
+{{{enabled}}}host-suffix, vibes.ai, proxy
+{{{enabled}}}host-suffix, atmeta.com, proxy
+{{{enabled}}}host-suffix, metaaivm.com, proxy
+{{{enabled}}}host-suffix, metaaiusercontent.com, proxy
+{{{enabled}}}host-suffix, ecto1usercontent.com, proxy
+{{{enabled}}}host, hatch.ecto1.ai, proxy
+{{{enabled}}}host, node.hatch.one, proxy
+{{{enabled}}}host, meta.privacy-gateway.cloudflare.com, proxy
+{{{enabled}}}host, meta.hpke-keys.privacy-gateway.cloudflare.com, proxy
+{{{enabled}}}host, meta-ohttp-relay-prod.fastly-edge.com, proxy
+{{{enabled}}}host, meta-ohttp-config-prod.fastly-edge.com, proxy
+{{{enabled}}}host-suffix, multimango.com, proxy
