@@ -2,7 +2,7 @@
 const KEY = "ikuuu_cookie";
 if (typeof $request !== "undefined") {
   const cookie = $request.headers["Cookie"] || $request.headers["cookie"];
-  if (cookie && cookie.includes("uid=")) {
+  if (cookie && (cookie.includes("uid=") || cookie.includes("key=") || cookie.includes("email="))) {
     const old = $prefs.valueForKey(KEY);
     $prefs.setValueForKey(cookie, KEY);
     if (old !== cookie) $notify("ikuuu 签到", "Cookie 获取成功", "可以关掉抓取开关，签到任务不受影响");
