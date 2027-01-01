@@ -1,0 +1,18 @@
+#!name=阿里云盘签到
+#!desc=抓取阿里云盘 token 并每天 0:30 自动签到。需开启资源解析器；token 抓到后可在面板关掉抓取开关，签到任务不受影响。
+#!author=莫然
+#!version=1.0
+#!updated=2027-01-01
+#!homepage=https://github.com/moran206619/moran206619
+#!arg switch cookie = true
+#!arg title cookie = 抓取Cookie
+#!arg info cookie = Cookie 抓到后可关闭，签到任务不受影响
+
+[rewrite_local]
+{{{cookie}}}^https:\/\/auth\.(aliyundrive|alipan)\.com\/v2\/account\/token url script-response-body https://raw.githubusercontent.com/lowking/Scripts/master/ali/aliYunPanCheckIn.js
+
+[task_local]
+30 0 * * * https://raw.githubusercontent.com/lowking/Scripts/master/ali/aliYunPanCheckIn.js, tag=阿里云签到, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/alicloud.png, enabled=true
+
+[mitm]
+hostname = auth.alipan.com, auth.aliyundrive.com
