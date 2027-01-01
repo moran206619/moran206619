@@ -4,16 +4,16 @@
 #!version=1.0
 #!updated=2027-01-01
 #!homepage=https://github.com/moran206619/moran206619
-#!arg switch script = true
-#!arg title script = 脚本开关
-#!arg info script = 关闭后整条重写不生效
-#!arg text count = 999
-#!arg title count = 变声次数
-#!arg info count = 面板里填的数字会写进变声次数
+#!arg switch rewrite = true
+#!arg title rewrite = 脚本开关
+#!arg info rewrite = 关闭后整条重写不生效
+#!arg text times = 999
+#!arg title times = 变声次数
+#!arg info times = 面板里填的数字会写进变声次数
 
 [rewrite_local]
-{{{script}}}^https?:\/\/kk\.weshine\.im\/v1\.0\/text2voice\/(checkCount|consumeCount) url jsonjq-response-body .data.totalCount = {{{count}}} | .data.currCount = {{{count}}}
-{{{script}}}^https?:\/\/kk\.weshine\.im\/v1\.0\/text2voice\/createTtsAudio url jsonjq-response-body .data.freeCount = {{{count}}}
+{{{rewrite}}}^https?:\/\/kk\.weshine\.im\/v1\.0\/text2voice\/(checkCount|consumeCount) url jsonjq-response-body .data.totalCount = {{{times}}} | .data.currCount = {{{times}}}
+{{{rewrite}}}^https?:\/\/kk\.weshine\.im\/v1\.0\/text2voice\/createTtsAudio url jsonjq-response-body .data.freeCount = {{{times}}}
 
 [mitm]
 hostname = kk.weshine.im

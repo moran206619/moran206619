@@ -4,12 +4,12 @@
 #!version=1.0
 #!updated=2027-01-01
 #!homepage=https://github.com/moran206619/moran206619
-#!arg switch capture = true
-#!arg title capture = 抓取Cookie
-#!arg info capture = Cookie 抓到后可关闭，签到任务不受影响
+#!arg switch cookie = true
+#!arg title cookie = 抓取Cookie
+#!arg info cookie = Cookie 抓到后可关闭，签到任务不受影响
 
 [rewrite_local]
-{{{capture}}}^https?:\/\/api.wfdata.club\/v1\/auth\/signin url script-request-body https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/复写规则/weifeng/cookie.js
+{{{cookie}}}^https?:\/\/api.wfdata.club\/v1\/auth\/signin url script-request-body https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/复写规则/weifeng/cookie.js
 
 [task_local]
 1 0 * * * https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/复写规则/weifeng/weifeng-tasks.js, tag=威锋签到, img-url=https://raw.githubusercontent.com/moran206619/moran206619/main/icon/%E5%A8%81%E9%94%8B.png, enabled=true

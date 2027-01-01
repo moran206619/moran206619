@@ -4,62 +4,62 @@
 #!version=1.0
 #!updated=2027-01-01
 #!homepage=https://github.com/moran206619/moran206619
-#!arg switch enabled = true
-#!arg title enabled = 启用规则
-#!arg info enabled = 关闭后整表规则不生效
+#!arg switch unbreak = true
+#!arg title unbreak = 启用规则
+#!arg info unbreak = 关闭后整表规则不生效
 
 # > dedao
-{{{enabled}}}DOMAIN-SUFFIX,umiwi.com
+{{{unbreak}}}DOMAIN-SUFFIX,umiwi.com
 # > general
-{{{enabled}}}DOMAIN,app.adjust.com
-{{{enabled}}}DOMAIN,app.appsflyer.com
-{{{enabled}}}DOMAIN,bdtj.tagtic.cn
+{{{unbreak}}}DOMAIN,app.adjust.com
+{{{unbreak}}}DOMAIN,app.appsflyer.com
+{{{unbreak}}}DOMAIN,bdtj.tagtic.cn
 # > alibaba
-{{{enabled}}}DOMAIN,log.mmstat.com
-{{{enabled}}}DOMAIN,sycm.mmstat.com
+{{{unbreak}}}DOMAIN,log.mmstat.com
+{{{unbreak}}}DOMAIN,sycm.mmstat.com
 # > bilibili
-{{{enabled}}}DOMAIN-SUFFIX,bilivideo.cn
-{{{enabled}}}DOMAIN-SUFFIX,bilivideo.com
+{{{unbreak}}}DOMAIN-SUFFIX,bilivideo.cn
+{{{unbreak}}}DOMAIN-SUFFIX,bilivideo.com
 # > google
-{{{enabled}}}DOMAIN-SUFFIX,blog.google
-{{{enabled}}}DOMAIN-SUFFIX,googletraveladservices.com
-{{{enabled}}}DOMAIN,clientservices.googleapis.com
-{{{enabled}}}DOMAIN,update.googleapis.com
-{{{enabled}}}DOMAIN,dl.google.com
-{{{enabled}}}DOMAIN,dl.l.google.com
-{{{enabled}}}DOMAIN,update.googleapis.com
+{{{unbreak}}}DOMAIN-SUFFIX,blog.google
+{{{unbreak}}}DOMAIN-SUFFIX,googletraveladservices.com
+{{{unbreak}}}DOMAIN,clientservices.googleapis.com
+{{{unbreak}}}DOMAIN,update.googleapis.com
+{{{unbreak}}}DOMAIN,dl.google.com
+{{{unbreak}}}DOMAIN,dl.l.google.com
+{{{unbreak}}}DOMAIN,update.googleapis.com
 # > Firebase Cloud Messaging
-{{{enabled}}}DOMAIN,mtalk.google.com
-{{{enabled}}}DOMAIN,alt1-mtalk.google.com
-{{{enabled}}}DOMAIN,alt2-mtalk.google.com
-{{{enabled}}}DOMAIN,alt3-mtalk.google.com
-{{{enabled}}}DOMAIN,alt4-mtalk.google.com
-{{{enabled}}}DOMAIN,alt5-mtalk.google.com
-{{{enabled}}}DOMAIN,alt6-mtalk.google.com
-{{{enabled}}}DOMAIN,alt7-mtalk.google.com
-{{{enabled}}}DOMAIN,alt8-mtalk.google.com
+{{{unbreak}}}DOMAIN,mtalk.google.com
+{{{unbreak}}}DOMAIN,alt1-mtalk.google.com
+{{{unbreak}}}DOMAIN,alt2-mtalk.google.com
+{{{unbreak}}}DOMAIN,alt3-mtalk.google.com
+{{{unbreak}}}DOMAIN,alt4-mtalk.google.com
+{{{unbreak}}}DOMAIN,alt5-mtalk.google.com
+{{{unbreak}}}DOMAIN,alt6-mtalk.google.com
+{{{unbreak}}}DOMAIN,alt7-mtalk.google.com
+{{{unbreak}}}DOMAIN,alt8-mtalk.google.com
 # > paramount+
 # DOMAIN,pubads.g.doubleclick.net
 # > tencent
-{{{enabled}}}DOMAIN,fairplay.l.qq.com
-{{{enabled}}}DOMAIN,livew.l.qq.com
-{{{enabled}}}DOMAIN,vd.l.qq.com
-{{{enabled}}}DOMAIN,vi.l.qq.com
+{{{unbreak}}}DOMAIN,fairplay.l.qq.com
+{{{unbreak}}}DOMAIN,livew.l.qq.com
+{{{unbreak}}}DOMAIN,vd.l.qq.com
+{{{unbreak}}}DOMAIN,vi.l.qq.com
 # > Weixin
-{{{enabled}}}DOMAIN-SUFFIX,dns.weixin.qq.com.cn
-{{{enabled}}}DOMAIN-SUFFIX,dns.weixin.qq.com
+{{{unbreak}}}DOMAIN-SUFFIX,dns.weixin.qq.com.cn
+{{{unbreak}}}DOMAIN-SUFFIX,dns.weixin.qq.com
 # > Strava
-{{{enabled}}}DOMAIN,analytics.strava.com
+{{{unbreak}}}DOMAIN,analytics.strava.com
 # > umeng
-{{{enabled}}}DOMAIN,msg.umeng.com
-{{{enabled}}}DOMAIN,msg.umengcloud.com
+{{{unbreak}}}DOMAIN,msg.umeng.com
+{{{unbreak}}}DOMAIN,msg.umengcloud.com
 # > zhiboba
-{{{enabled}}}DOMAIN-SUFFIX,stats.qiumibao.com
+{{{unbreak}}}DOMAIN-SUFFIX,stats.qiumibao.com
 
 # > qq安全中心（本地补充，2026-12-25 实测放行后令牌可刷新）
-{{{enabled}}}DOMAIN-SUFFIX,rmonitor.qq.com
-{{{enabled}}}DOMAIN-SUFFIX,rqd.qq.com
-{{{enabled}}}DOMAIN-SUFFIX,mazu.m.qq.com
-{{{enabled}}}DOMAIN-SUFFIX,apd-pcdnwxstat.teg.tencent-cloud.net
-{{{enabled}}}DOMAIN-SUFFIX,apd-nat.teg.tencent-cloud.net
-{{{enabled}}}DOMAIN-SUFFIX,apd-login.teg.tencent-cloud.net
+{{{unbreak}}}DOMAIN-SUFFIX,rmonitor.qq.com
+{{{unbreak}}}DOMAIN-SUFFIX,rqd.qq.com
+{{{unbreak}}}DOMAIN-SUFFIX,mazu.m.qq.com
+{{{unbreak}}}DOMAIN-SUFFIX,apd-pcdnwxstat.teg.tencent-cloud.net
+{{{unbreak}}}DOMAIN-SUFFIX,apd-nat.teg.tencent-cloud.net
+{{{unbreak}}}DOMAIN-SUFFIX,apd-login.teg.tencent-cloud.net
