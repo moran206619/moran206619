@@ -1,6 +1,7 @@
 #!name=Muse
 #!desc=Muse 分流规则，16 条，强制走 Ai 合集策略组
 #!author=莫然
+#!version=1.0
 #!date=2027-01-01
 #!updated=2027-01-01
 #!category=分流规则
