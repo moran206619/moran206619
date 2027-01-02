@@ -1,3 +1,9 @@
+/*
+落地IP 显示脚本（圈 X 首页左上角）
+用法：在配置 [general] 里加一行（接口和脚本两个地址都要，逗号分隔）：
+geo_location_checker=http://ip-api.com/json/?lang=zh-CN&fields=status%2Ccountry%2CcountryCode%2Ccity%2Cquery%2Cas%2Cmobile%2Cproxy%2Chosting%2Cisp, https://raw.githubusercontent.com/moran206619/moran206619/refs/heads/main/Scripts/%E8%AF%B7%E6%B1%82%E5%88%97%E8%A1%A8/geo-ip.js
+显示：国旗 类型 · 城市 / 落地IP：x.x.x.x · ASN · 运营商
+*/
 if ($response.statusCode != 200) {
     $done({ title: "请求失败", subtitle: "HTTP状态码: " + $response.statusCode, ip: "0.0.0.0" });
 } else {
